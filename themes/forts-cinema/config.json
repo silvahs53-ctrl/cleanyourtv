@@ -1,0 +1,17 @@
+{
+  "background_color": "#0B0E15",
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 0,
+  "wallpaper_dim": 35,
+  "wallpaper_true_color": true,
+  "cinematic_home": true,
+  "dock_glass": true,
+  "icon_only_buttons": true,
+  "app_glow": true,
+  "glow_style": "horizon",
+  "focus_overshoot": false,
+  "greeting_name": "Forts",
+  "clock_format": "24",
+  "home_idle_clock_minutes": 5,
+  "clock_wallpaper": true
+}

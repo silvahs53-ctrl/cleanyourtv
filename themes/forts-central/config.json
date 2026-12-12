@@ -1,0 +1,23 @@
+{
+  "background_color": "#0B0E15",
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 0,
+  "wallpaper_true_color": true,
+  "dock_glass": true,
+  "dock_opacity": 60,
+  "glass_style": "rim",
+  "ambient_glow": false,
+  "app_glow": false,
+  "icon_only_buttons": true,
+  "wifi_status_color": true,
+  "wifi_status_warnings": true,
+  "focus_overshoot": false,
+  "fade_rows": true,
+  "show_stats": true,
+  "greeting_name": "Central Forts",
+  "clock_format": "24",
+  "home_idle_clock_minutes": 5,
+  "clock_wallpaper": true,
+  "clock_wallpaper_dim": 40,
+  "clock_glow": false
+}
